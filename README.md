@@ -1,4 +1,4 @@
-<!-- SCREENSHOT: paste the dashboard screenshot here, e.g. ![IPL Analysis dashboard](ipl-dashboard.png) -->
+![IPL Analysis 2008-2025 dashboard](ipl-dashboard.jpg)
 
 # IPL Analysis 2008-2025 (Power BI)
 
